@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Filmi Radar – Movie Recommendation</title>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav">
+  <a class="logo" href="/">filmi<span>radar</span></a>
+  <input id="search" type="search" placeholder="Movie search karo…" aria-label="Search">
+  <button class="btn" id="surprise">🎲 Surprise me</button>
+  <button class="btn ghost" id="myListBtn">❤ My List <b id="count">0</b></button>
+</header>
+<section class="hero" id="hero"></section>
+<section class="filters">
+  <div class="chips" id="genreChips"></div>
+  <div class="chips" id="langChips"></div>
+  <select id="sort" aria-label="Sort">
+    <option value="popularity.desc">Popular</option>
+    <option value="vote_average.desc">Top rated</option>
+    <option value="primary_release_date.desc">Newest</option>
+  </select>
+</section>
+<main>
+  <div class="row-head"><h2>🔥 Trending this week</h2><div><button class="arrow" data-dir="-1">‹</button><button class="arrow" data-dir="1">›</button></div></div>
+  <div class="rail" id="rail"></div>
+  <h2 id="grid">Explore</h2>
+  <div class="grid" id="movies"></div>
+  <p class="empty" id="empty" hidden></p>
+  <div class="more"><button class="btn ghost" id="more" hidden>Aur dikhao</button></div>
+  <h2>✨ Aapke liye picks</h2>
+  <p class="sub">Movies ko ♡ karo, picks aapke taste ke hisaab se badal jayenge.</p>
+  <div class="grid" id="recs"></div>
+</main>
+<div class="modal" id="modal" hidden>
+  <div class="sheet" role="dialog" aria-modal="true"><button class="close" id="close" aria-label="Close">✕</button><div id="detail"></div></div>
+</div>
+<div class="toast" id="toast"></div>
+<footer>Filmi Radar · student project · Data: TMDB, OMDb, MDBList, Watchmode. This product uses the TMDB API but is not endorsed or certified by TMDB. Streaming data JustWatch/Watchmode.</footer>
+<script src="script.js"></script>
+</body>
+</html>
